@@ -1,0 +1,29 @@
+$ npm run build
+
+> anime-strikers@0.1.0 build
+> npm run build --workspaces --if-present
+
+
+> @strikers/client@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 2306 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.66 kB │ gzip:   0.40 kB
+dist/assets/index-C45FDoc4.css   45.82 kB │ gzip:   9.27 kB
+dist/assets/index-BbmO_YL4.js   497.38 kB │ gzip: 153.89 kB │ map: 2,530.92 kB
+
+✓ built in 1.45s
+
+> @strikers/server@0.1.0 build
+> node scripts/build.mjs
+
+
+  dist/index.js      231.4kb
+  dist/index.js.map  476.2kb
+
+⚡ Done in 35ms
+exit=0

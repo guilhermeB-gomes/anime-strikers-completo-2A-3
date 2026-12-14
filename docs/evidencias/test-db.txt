@@ -1,0 +1,25 @@
+$ npm run test:db   (PostgreSQL 17.5 real, migrations 0001 + 0002 aplicadas em ordem)
+
+> anime-strikers@0.1.0 test:db
+> npm run test:db -w @strikers/server
+
+
+> @strikers/server@0.1.0 test:db
+> bash scripts/test-db.sh
+
+SQL aplicado. Tabelas no schema public: 14
+SQL aplicado. Tabelas no schema public: 15
+
+ RUN  v5.1.1 /home/claude/anime-strikers/apps/server
+
+ ✓ test/prisma-repository.test.ts (6 tests) 3698ms
+   ✓ PrismaRepository (PostgreSQL real) (6)
+     ✓ persiste uma partida inteira e a recupera idêntica em um servidor novo 1465ms
+     ✓ atualiza vitórias/empates/derrotas uma única vez e devolve o histórico 835ms
+
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Start at  21:23:19
+   Duration  4.03s (tests 95%, import 4%, transform 1%)
+
+exit=0

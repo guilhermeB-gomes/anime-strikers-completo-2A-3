@@ -1,0 +1,70 @@
+$ npm test
+
+> anime-strikers@0.1.0 test
+> npm run test --workspaces --if-present
+
+
+> @strikers/shared@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.1 /home/claude/anime-strikers/packages/shared
+
+ ✓ test/rules.test.ts (18 tests) 40ms
+ ✓ test/chat.test.ts (6 tests) 9ms
+
+ Test Files  2 passed (2)
+      Tests  24 passed (24)
+   Start at  21:22:58
+   Duration  444ms (import 63%, tests 27%, transform 6%, worker 3%)
+
+
+> @strikers/client@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.1 /home/claude/anime-strikers/apps/client
+
+ ✓ test/room-ui.test.tsx (12 tests) 572ms
+ ✓ test/ui.test.tsx (15 tests) 390ms
+ ✓ test/character-images.test.tsx (8 tests) 217ms
+ ✓ test/name-form.test.tsx (2 tests) 170ms
+
+ Test Files  4 passed (4)
+      Tests  37 passed (37)
+   Start at  21:23:00
+   Duration  6.27s (environment 38%, tests 23%, setup 19%, import 14%, transform 5%)
+
+Environment  jsdom was created 4 times · 2.20s total, 38% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+
+> @strikers/server@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.1 /home/claude/anime-strikers/apps/server
+
+ ✓ test/socket.test.ts (13 tests) 5242ms
+   ✓ multiplayer (3 jogadores reais) (6)
+     ✓ desconexão não para o leilão e a reconexão recupera o estado da sessão 407ms
+     ✓ partida completa com 2 humanos + 1 bot: leilão, escalação, campeonato e resultados sincronizados 4002ms
+ ✓ test/catalog.test.ts (19 tests) 967ms
+   ✓ rotas HTTP do catálogo (2)
+     ✓ serve a imagem pelo próprio servidor (mesma origem), com cache e sem sniffing 863ms
+ ✓ test/engine.test.ts (22 tests) 373ms
+ ✓ test/game-service.test.ts (22 tests) 381ms
+ ✓ test/rooms-v2.test.ts (24 tests) 376ms
+ ✓ test/config.test.ts (5 tests) 9ms
+ ↓ test/prisma-repository.test.ts (6 tests | 6 skipped)
+
+ Test Files  6 passed | 1 skipped (7)
+      Tests  105 passed | 6 skipped (111)
+   Start at  21:23:07
+   Duration  9.27s (tests 86%, import 12%, transform 2%)
+
+    Isolate  7 workers spawned · ~93ms startup each (spawn + environment, per file)
+             at least ~558ms faster with isolate: false — reuses workers across files instead of one per file
+
+exit=0

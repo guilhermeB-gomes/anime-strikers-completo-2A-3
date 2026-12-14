@@ -1,0 +1,56 @@
+[  0.0s] Persistência: memória (defina DATABASE_URL para usar PostgreSQL)
+[  0.0s] Servidor no ar em http://127.0.0.1:38829
+[  0.2s] Ana conectou (convidado autenticado por token assinado)
+[  0.3s] Beto conectou (convidado autenticado por token assinado)
+[  0.3s] Ana criou a sala. Código gerado: FR29M
+[  0.3s] Beto entrou pelo código: ok
+[  0.3s] Lobby idêntico para todos: Ana (anfitrião), Kaito Bot [bot], Beto
+[  0.3s] Beto (não anfitrião) tenta iniciar: recusado → NOT_HOST
+[  0.3s] Ana inicia o leilão: ok
+[  2.8s] Leilão  1/21: Kojiro Hyuga (ATA, OVR 84, base 7 M) → Ana contratou por 30 M (22 lances)
+[  5.5s] Leilão  2/21: Genzo Wakabayashi (GOL, OVR 85, base 8 M) → Beto contratou por 30 M (22 lances)
+[  8.1s] Leilão  3/21: Endou Mamoru (GOL, OVR 80, base 5 M) → Kaito Bot contratou por 24 M (19 lances)
+[  9.9s] Leilão  4/21: Son Goku (ATA, OVR 91, base 11 M) → Kaito Bot contratou por 25 M (13 lances)
+[ 12.5s] Leilão  5/21: Tenshinhan (ZAG, OVR 72, base 2 M) → Ana contratou por 24 M (21 lances)
+[ 14.6s] Leilão  6/21: Nobara Kugisaki (ATA, OVR 73, base 2 M) → Kaito Bot contratou por 19 M (16 lances)
+[ 16.6s] Leilão  7/21: Kakashi Hatake (MEI, OVR 83, base 7 M) → Beto contratou por 20 M (13 lances)
+[ 19.0s] Leilão  8/21: Nami (MEI, OVR 71, base 2 M) → Kaito Bot contratou por 19 M (17 lances)
+[ 20.7s] Leilão  9/21: Kazemaru Ichirouta (ZAG, OVR 71, base 2 M) → Kaito Bot contratou por 7 M (6 lances)
+[ 22.8s] Leilão 10/21: Seishiro Nagi (ATA, OVR 85, base 8 M) → Beto contratou por 20 M (13 lances)
+[ 24.5s] Leilão 11/21: Kabeyama Heigorou (ZAG, OVR 67, base 1 M) → Ana contratou por 6 M (6 lances)
+[ 26.3s] Leilão 12/21: Sae Itoshi (MEI, OVR 89, base 10 M) → Ana contratou por 18 M (9 lances)
+[ 28.3s] Leilão 13/21: Son Gohan (MEI, OVR 84, base 7 M) → Ana contratou por 19 M (11 lances)
+[ 30.1s] Leilão 14/21: Shikamaru Nara (MEI, OVR 79, base 4 M) → Beto contratou por 5 M (2 lances)
+[ 31.8s] Leilão 15/21: Rock Lee (ATA, OVR 75, base 2 M) → Beto contratou por 5 M (4 lances)
+[ 33.6s] Leilão 16/21: Sasuke Uchiha (ATA, OVR 87, base 8 M) → Beto contratou por 8 M (1 lances)
+[ 35.3s] Leilão 17/21: Usopp (ATA, OVR 61, base 1 M) → Kaito Bot contratou por 3 M (3 lances)
+[ 37.1s] Leilão 18/21: Tsubasa Ozora (MEI, OVR 88, base 8 M) → Beto contratou por 8 M (1 lances)
+[ 37.4s] Leilão 19/21: Nico Robin (MEI, OVR 76, base 4 M) → sem lances
+[ 39.1s] Leilão 20/21: Takeshi Kishida (ATA, OVR 72, base 2 M) → Ana contratou por 2 M (1 lances)
+[ 39.4s] Leilão 21/21: Jun Misugi (MEI, OVR 77, base 4 M) → sem lances
+[ 39.6s] — Orçamentos e elencos ao fim do leilão (visão da Ana = visão do Beto) —
+[ 39.6s] Ana        orçamento   1 M | gasto  99 M | elenco 6 | força 73.2
+[ 39.6s] Kaito Bot  orçamento   3 M | gasto  97 M | elenco 6 | força 77.2
+[ 39.6s] Beto       orçamento   4 M | gasto  96 M | elenco 7 | força 85.9
+[ 39.6s] Estado idêntico nos dois clientes: SIM
+[ 39.6s] Personagens contratados: 19, repetidos: 0
+[ 39.6s] Ana tenta iniciar antes de todos confirmarem: recusado → LINEUP_PENDING
+[ 39.6s] Escalações confirmadas por todos (bots já entram confirmados)
+[ 39.6s] Campeonato iniciado (pontos corridos, turno único)
+[ 39.7s] Rodada 1: Beto 3 x 1 Kaito Bot | MVP: Tsubasa Ozora
+[ 39.7s] Rodada 2: Beto 5 x 1 Ana | MVP: Seishiro Nagi
+[ 39.7s] Rodada 3: Ana 2 x 0 Kaito Bot | MVP: Kojiro Hyuga
+[ 39.7s] — Classificação final —
+  #  Treinador   P   V  E  D  GP GC  SG
+  1  Beto        6   2  0  0   8  2   6
+  2  Ana         3   1  0  1   3  5  -2
+  3  Kaito Bot   0   0  0  2   1  5  -4
+[ 39.7s] Resultados idênticos para os dois clientes: SIM
+[ 39.7s] Trecho narrado da 1ª partida:
+      0' Começa a partida!
+      4' Sasuke Uchiha chuta para fora.
+      8' Son Goku corta a jogada com firmeza.
+     13' Passe decisivo de Nami para Son Goku!
+     13' Son Goku finaliza e a bola passa raspando a trave.
+     17' Passe decisivo de Sasuke Uchiha para Seishiro Nagi!
+[ 39.7s] Demonstração concluída.

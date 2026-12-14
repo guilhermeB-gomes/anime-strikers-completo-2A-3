@@ -1,0 +1,18 @@
+$ E2E_USE_SPARTICUZ=1 npx playwright test   (Chromium real; executado em duas partes)
+
+== Parte 1: desktop (fluxos A, B+C, D) e tablet. A execução foi interrompida pelo ambiente antes do teste de celular. ==
+
+Running 5 tests using 1 worker
+
+  ✓  1 [desktop] › e2e/flows.spec.ts:5:3 › Fluxo A — jogador contra bots › do leilão ao resultado do campeonato (1.1m)
+  ✓  2 [desktop] › e2e/flows.spec.ts:57:3 › Fluxos B e C — multiplayer e persistência › dois jogadores: lobby, leilão sincronizado, recarregar a página e campeonato (1.3m)
+  ✓  3 [desktop] › e2e/responsive.spec.ts:9:1 › telas principais sem cortes, sem rolagem horizontal e com botões funcionais (1.5m)
+  ✓  4 [tablet] › e2e/responsive.spec.ts:9:1 › telas principais sem cortes, sem rolagem horizontal e com botões funcionais (1.3m)
+
+== Parte 2: npx playwright test --project=mobile ==
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › e2e/responsive.spec.ts:9:1 › telas principais sem cortes, sem rolagem horizontal e com botões funcionais (1.6m)
+
+  1 passed (2.2m)
